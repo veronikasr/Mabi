@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    font-family: Roboto;
+    background-color: #475569;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 80px;
+}
+
+.header__cnt{
+    display: flex;
+    align-items: center;
+    gap: 48px;
+}
+
+.header__logo{
+    width: 108px;
+}
+
+.header__menu{
+    display: flex;
+    gap: 48px;
+
+}
+
+.header__link{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+.header__btn{
+    padding: 12px 28px;
+    border-radius: 40px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    font-weight: 700;
+}
+
+.header__btn--white{
+    background-color: white;
+    color: #000000;
+}
+
+.header__link--selected{
+    border-bottom: 2px solid white;
+}
+
+
+
+.header__link:hover{
+    transform: scale(1.1);
+}
+
+.header__btn:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.header__buttons{
+    gap: 10px;
+    display: flex;
+}
+
+.header__mobile{
+    cursor: pointer;
+    display: none;
+}
+
+.hero{
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    padding: 59px 80px 0px 80px;
+    justify-content: space-between;
+}
+
+.hero__cnt{
+    max-width: 634px;
+}
+
+.hero__title{
+    font-size: 52px;
+    color: white;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.hero__subtitle{
+    font-size: 40px;
+    margin: 0;
+    color: #CBD5E1;
+    margin-bottom: 32px;
+}
+
+.hero__text{
+    font-size: 16px;
+    color: white;
+    margin-bottom: 32px;
+}
+
+.hero__btn{
+    padding: 12px 28px;
+    border-radius: 40px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    font-weight: 700;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width: 768px ){
+    .header__menu{
+    display: none;
+    }
+    .header__buttons{
+        display: none;
+    }
+    .header__logo{
+        width: 75px;
+    }
+    .header__mobile{
+        display: block;
+        width: 24px;
+    }
+    .header{
+        padding: 16px;
+    }
+
+    .hero{
+        padding: 29px 16px 48px 16px;
+        flex-direction: column;
+        height: 75vh;
+    }
+    .hero__cnt{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 361px;
+    }
+    .hero__title{
+        font-size: 40px;
+    }
+    .hero__subtitle{
+        font-size: 32px;
+    }
+    .hero__text{
+        font-size: 18px;
+    }
+    .hero__image{
+        width: 90%;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
