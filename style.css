@@ -113,6 +113,148 @@ body{
     font-weight: 700;
 }
 
+.part{
+    padding: 80px 0;
+    background-color: #f1f5f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.part__title{
+    font-size: 56px;
+    color: #0F172A;
+}
+
+.part__cnt{
+    display: flex;
+    gap: 80px;
+    align-items: center;
+
+}
+
+
+.about{
+    padding: 80px 0;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+.about__title{
+    font-size: 56px;
+    color: #0F172A;
+}
+.about__cnt{
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    justify-content: center;
+}
+.about__card{
+    border: 5px solid #9ca3af;
+    text-align: center;
+    padding: 32px;
+    border-radius: 10px;
+    width: 18%;
+    
+}
+
+
+.turpis{
+    padding: 80px;
+    background-color: #f1f5f9;
+    display: flex;
+    justify-content: space-between;
+}
+.turpis__cnt{
+    max-width: 500px;
+}
+.turpis__title{
+    font-size: 56px;
+    color: #0F172A;
+    margin-bottom: 32px;
+}
+.turpis__text{
+    font-size: 20px;
+    color: #0f172a;
+}
+
+.sapiem{
+    padding: 80px;
+    background-color: #f1f5f9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.sapiem__cnt{
+    min-width: 700px;
+    
+}
+.sapiem__title{
+    font-size: 56px;
+    color: #0F172A;
+    margin-bottom: 32px;
+}
+.sapiem__text{
+    font-size: 20px;
+    color: #0f172a;
+}
+
+
+.non{
+    padding: 80px;
+    background-color: #f1f5f9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.non__cnt{
+    min-width: 700px;
+    
+}
+.non__title{
+    font-size: 56px;
+    color: #0F172A;
+    margin-bottom: 32px;
+}
+.non__text{
+    font-size: 20px;
+    color: #0f172a;
+}
+
+.app{
+    display: flex;
+    gap: 80px;
+    align-items: center;
+    padding: 59px 80px 0px 80px;
+    justify-content: space-between;
+}
+.app__cnt{
+    max-width: 634px;
+}
+.app__title{
+    font-size: 52px;
+    color: white;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+.app__text{
+    font-size: 24px;
+    color: white;
+    margin-bottom: 32px;
+}
+.app__btn{
+    padding: 20px 48px;
+    border-radius: 40px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    font-weight: 700;
+    font-size: 24px;
+}
 
 
 
@@ -174,6 +316,125 @@ body{
         font-size: 18px;
     }
     .hero__image{
+        width: 90%;
+    }
+
+    .part{
+        padding: 48px 0;
+        gap: 32px;
+    }
+    .part__title{
+        font-size: 36px;
+    }
+    .part__cnt{
+        gap: 16px;
+    }
+    .part__image{
+        min-width: 60px;
+    }
+
+    .about{
+        padding: 48px 0;
+        gap: 32px;
+    }
+    .about__title{
+        font-size: 36px;
+    }
+    .about__cnt{
+        flex-direction: column;
+    }
+    .about__card{
+        width: 70%;
+    }
+
+    .turpis{
+        padding: 48px 16px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .turpis__title{
+        font-size: 32px;
+    }
+    .turpis__text{
+        font-size: 16px;
+    }
+    .turpis__cnt{
+        width: 70%;
+        text-align: center;
+    }
+    .turpis__img{
+        width: 100%;
+        
+    }
+
+    .about__img{
+        width: 64px;
+    }
+
+
+    .sapiem{
+        padding: 48px 16px;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+    }
+    .sapiem__title{
+        font-size: 32px;
+    }
+    .sapiem__text{
+        font-size: 16px;
+    }
+    .sapiem__cnt{
+        width: 70%;
+        text-align: center;
+    }
+    .sapiem__img{
+        width: 100%;
+    }
+
+
+    .non{
+        padding: 48px 16px;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+    }
+    .non__title{
+        font-size: 32px;
+    }
+    .non__text{
+        font-size: 16px;
+    }
+    .non__cnt{
+        width: 70%;
+        text-align: center;
+    }
+    .non__img{
+        width: 100%;
+    }
+
+
+    .app{
+        padding: 29px 16px 48px 16px;
+        flex-direction: column;
+        gap: 48px;
+    }
+    .app__cnt{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 361px;
+        text-align: center;
+    }
+    .app__title{
+        font-size: 40px;
+    }
+    .app__text{
+        font-size: 18px;
+    }
+    .app__image{
         width: 90%;
     }
 }
